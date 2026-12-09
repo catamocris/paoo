@@ -1,0 +1,9 @@
+/home/cata/Desktop/paoo/teme/lucrarea7/build/CMakeFiles/edit_cache.dir
+/home/cata/Desktop/paoo/teme/lucrarea7/build/CMakeFiles/rebuild_cache.dir
+/home/cata/Desktop/paoo/teme/lucrarea7/build/src/CMakeFiles/speed_limits.dir
+/home/cata/Desktop/paoo/teme/lucrarea7/build/src/CMakeFiles/vehicle.dir
+/home/cata/Desktop/paoo/teme/lucrarea7/build/src/CMakeFiles/car.dir
+/home/cata/Desktop/paoo/teme/lucrarea7/build/src/CMakeFiles/truck.dir
+/home/cata/Desktop/paoo/teme/lucrarea7/build/src/CMakeFiles/tema5.dir
+/home/cata/Desktop/paoo/teme/lucrarea7/build/src/CMakeFiles/edit_cache.dir
+/home/cata/Desktop/paoo/teme/lucrarea7/build/src/CMakeFiles/rebuild_cache.dir

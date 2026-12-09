@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtruck.a CMakeFiles/truck.dir/truck.cpp.o
+/usr/bin/ranlib libtruck.a

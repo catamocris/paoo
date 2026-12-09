@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/tema5.dir/main.cpp.o -o tema5  libcar.a libtruck.a libspeed_limits.a libvehicle.a 

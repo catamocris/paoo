@@ -1,0 +1,2 @@
+/usr/bin/ar qc libspeed_limits.a CMakeFiles/speed_limits.dir/speed_limits.cpp.o
+/usr/bin/ranlib libspeed_limits.a
